@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { BrowserRouter as Router } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Navbar from './components/Navbar';
@@ -8,8 +8,6 @@ import Projects from './components/Projects';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import CustomCursor from './components/CustomCursor';
-import ScrollProgress from './components/ScrollProgress';
 import { ThemeProvider } from './context/ThemeContext';
 import './App.css';
 
@@ -52,8 +50,6 @@ function App() {
     <ThemeProvider>
       <Router>
         <div className="App">
-          <CustomCursor />
-          <ScrollProgress />
           <Navbar />
           <AnimatePresence>
             <motion.main
